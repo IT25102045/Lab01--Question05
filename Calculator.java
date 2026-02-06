@@ -1,4 +1,4 @@
-public class IT25102045Q5 {
+public class Calculator {
 
     // User-defined method
     public static int add(int a, int b) {
@@ -26,5 +26,6 @@ public class IT25102045Q5 {
         int expr2 = add(square(add(4, 7)), square(add(8, 3)));
         System.out.println("Result of (4+7)^2 + (8+3)^2 = " + expr2);
     }
+
 
 }
